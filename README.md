@@ -18,7 +18,7 @@ Built with **React** (frontend), **Node/Express** (backend), and **MySQL/SQLite*
 ## Live Demo
 
 Watch a short demo video showcasing the app here:  
-**[Insert Your Unlisted Video Link]**
+**(https://screenapp.io/app/v/YKBcxnNGY7)**
 
 ---
 
@@ -115,13 +115,15 @@ Endpoint	Method	Description
 
 Screenshots
 Product Grid
-![Product Grid](backend/assets/ProductGrid.png)
+![Product Grid](screenshots/ProductGrid.png)
+
 
 Cart Drawer
-![Cart Drawer](backend/assets/CartDrawer.png)
+![Cart Drawer](screenshots/CartDrawer.png)
+
 
 Checkout 
-![Checkout](backend/assets/Checkout.png)
+![Checkout](screenshots/Checkout.png)
 
 Receipt
-![Receipt Modal](backend/assets/Receipt.png)
+![Receipt Modal](screenshots/Receipt.png)
